@@ -57,6 +57,7 @@ RUN [ -f /etc/apt/sources.list.d/debian.sources ] && rm /etc/apt/sources.list.d/
  && (cd /var/tmp; dpkg -i unrar*.deb)                                       \
  && mkdir -p /var/cache/git                                                 \
  && (cd /var/cache/git; git clone https://github.com/internetarchive/bookreader) \
+ && (cd /var/cache/git; git checkout 563ff55fbb0545fb1ca3fedc5b9d2979b720e2be ) \
  && (cd /var/cache/git/bookreader; git checkout -b laboratory)              \
  && (                                                                       \
       cd /var/cache/git/bookreader                                          \
